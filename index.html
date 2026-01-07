@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Irfan DApp - Tools</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #1e0533, #0f0520);
+            color: #fff;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 40px 20px;
+        }
+        
+        h1 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            text-align: center;
+            background: linear-gradient(90deg, #ff00cc, #00ffcc, #ffff00, #ff00cc);
+            background-size: 300%;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            animation: rainbow 8s linear infinite;
+        }
+        
+        @keyframes rainbow {
+            0% { background-position: 0% 50%; }
+            100% { background-position: 300% 50%; }
+        }
+        
+        .subtitle {
+            font-size: 1.2rem;
+            margin-bottom: 60px;
+            opacity: 0.9;
+            text-align: center;
+        }
+        
+        .cards-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 30px;
+            width: 100%;
+            max-width: 1200px;
+        }
+        
+        .card {
+            position: relative;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 20px;
+            overflow: hidden;
+            cursor: pointer;
+            transition: transform 0.4s ease, box-shadow 0.4s ease;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .card::before {
+            content: '';
+            position: absolute;
+            top: -2px; left: -2px; right: -2px; bottom: -2px;
+            background: linear-gradient(45deg, #ff00cc, #00ffcc, #ffff00, #ff0066, #00ffff);
+            background-size: 300%;
+            z-index: -1;
+            border-radius: 22px;
+            animation: borderGlow 6s linear infinite;
+        }
+        
+        @keyframes borderGlow {
+            0% { background-position: 0% 50%; }
+            100% { background-position: 300% 50%; }
+        }
+        
+        .card:hover {
+            transform: translateY(-15px) scale(1.03);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+        }
+        
+        .card:hover::before {
+            animation-duration: 2s;
+        }
+        
+        .card-content {
+            padding: 40px 30px;
+            text-align: center;
+            position: relative;
+            z-index: 2;
+        }
+        
+        .card-number {
+            font-size: 1.2rem;
+            opacity: 0.7;
+            margin-bottom: 10px;
+        }
+        
+        .card-title {
+            font-size: 1.8rem;
+            font-weight: 700;
+            margin-bottom: 15px;
+        }
+        
+        .card-desc {
+            font-size: 1rem;
+            opacity: 0.9;
+            margin-bottom: 25px;
+            line-height: 1.6;
+        }
+        
+        .visit-btn {
+            display: inline-block;
+            padding: 12px 30px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 50px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            color: #fff;
+        }
+        
+        .visit-btn:hover {
+            background: rgba(255, 255, 255, 0.2);
+            transform: scale(1.1);
+        }
+        
+        @media (max-width: 768px) {
+            h1 { font-size: 2.5rem; }
+            .cards-container { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+    <h1>Irfan DApp</h1>
+    <p class="subtitle">Powerful Free Tools Collection</p>
+    
+    <div class="cards-container">
+        <a href="https://mirfan-eth.github.io/All-in-on/" class="card">
+            <div class="card-content">
+                <div class="card-number">1.</div>
+                <h3 class="card-title">PDF Tools</h3>
+                <p class="card-desc">Convert Images to PDF • Merge Multiple PDFs • Basic Compression</p>
+                <span class="visit-btn">Visit Tool →</span>
+            </div>
+        </a>
+        
+        <a href="https://mirfan-eth.github.io/INVOICE-GENERATE-SYSTEM/" class="card">
+            <div class="card-content">
+                <div class="card-number">2.</div>
+                <h3 class="card-title">Tax Invoice</h3>
+                <p class="card-desc">Professional GST Invoice Generator</p>
+                <span class="visit-btn">Visit Tool →</span>
+            </div>
+        </a>
+        
+        <a href="https://mirfan-eth.github.io/Excel-Multi-File-Combine-Tool/" class="card">
+            <div class="card-content">
+                <div class="card-number">3.</div>
+                <h3 class="card-title">Excel Multi-File Combine Tool</h3>
+                <p class="card-desc">Combine multiple Excel/CSV files into one with ease</p>
+                <span class="visit-btn">Visit Tool →</span>
+            </div>
+        </a>
+        
+        <a href="https://mirfan-eth.github.io/Excel-Reconciliation-Tool/" class="card">
+            <div class="card-content">
+                <div class="card-number">4.</div>
+                <h3 class="card-title">Excel Reconciliation Tool</h3>
+                <p class="card-desc">Compare two Excel files quickly and accurately</p>
+                <span class="visit-btn">Visit Tool →</span>
+            </div>
+        </a>
+    </div>
+</body>
+</html>
